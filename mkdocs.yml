@@ -1,0 +1,15 @@
+site_name: Copper LPBF Qualification Handbook
+site_description: Vendor-neutral engineering guidance for copper LPBF RFQ intake, manufacturability review, inspection planning, and acceptance evidence.
+theme:
+  name: readthedocs
+nav:
+  - Handbook: index.md
+  - Material and final condition: material-condition.md
+  - Geometry and powder removal: geometry-and-powder-removal.md
+  - Qualification and acceptance: qualification-and-acceptance.md
+  - RFQ intake schema: rfq-intake-schema.md
+markdown_extensions:
+  - tables
+  - fenced_code
+  - toc:
+      permalink: true
